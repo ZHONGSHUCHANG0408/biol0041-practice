@@ -1,0 +1,12 @@
+Metric,Value
+Protein_CA_RMSD_A,19.932
+Pocket_residues,52
+Pocket_RMSD_whole_aligned_A,20.565
+Pocket_RMSD_locally_aligned_A,15.456
+Ligand_RMSD_whole_aligned_A,19.616
+Protein_ligand_min_distance_A,0.449
+Atom_pairs_below_2A,24
+Atom_pairs_below_3A,74
+Ligand_atoms_within_4A,23
+PoseBusters_protein_clashes,45
+PoseBusters_steric_pass,False
