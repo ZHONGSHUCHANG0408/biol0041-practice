@@ -1,0 +1,18 @@
+Test,Proposed Relevance,Purpose
+internal_steric_clash,High,Internal ligand steric clashes
+minimum_distance_to_protein,High,Ligand-protein atomic clashes
+minimum_distance_to_organic_cofactors,High,Clashes with organic cofactors
+minimum_distance_to_inorganic_cofactors,High,Clashes with inorganic cofactors
+minimum_distance_to_waters,High,Clashes with water molecules
+volume_overlap_with_protein,High,Ligand-protein volume overlap
+volume_overlap_with_organic_cofactors,High,Overlap with organic cofactors
+volume_overlap_with_inorganic_cofactors,High,Overlap with inorganic cofactors
+volume_overlap_with_waters,High,Overlap with water molecules
+bond_lengths,Medium,Chemical bond length validity
+bond_angles,Medium,Chemical bond angle validity
+internal_energy,Medium,Ligand conformational strain
+aromatic_ring_flatness,Medium,Aromatic ring geometry
+double_bond_flatness,Medium,Double bond geometry
+mol_pred_loaded,Basic,Predicted ligand can be loaded
+sanitization,Basic,Molecular chemistry sanitization
+all_atoms_connected,Basic,Ligand atom connectivity
