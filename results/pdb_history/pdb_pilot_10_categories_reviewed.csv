@@ -1,0 +1,11 @@
+PDB ID,Ligand ID,UniProt IDs,Protein History,Ligand History,Provisional Category,Notes,Ligand Contact Chains,Contact Protein UniProt IDs,Non-contact Protein UniProt IDs,Sequence History Notes,Redundancy Review
+10AD,A1E02,Q12791,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found,,,,,
+10AH,A1C4P,A7YT55,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found,,,,,"Related HDAC6 N530D structures; 10AH is labelled trans-BAS-2, 10AI cis-BAS-2; same ligand component ID A1C4P; retain provisionally; review isomer representation and pose similarity"
+10AI,A1C4P,A7YT55,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found,,,,,"Related HDAC6 N530D structures; 10AH is labelled trans-BAS-2, 10AI cis-BAS-2; same ligand component ID A1C4P; retain provisionally; review isomer representation and pose similarity"
+10AJ,A1C4J,Q14191,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found,,,,,
+10AK,A1C4L,Q14191,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found,,,,,
+10AP,A1C4O,Q14191,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found,,,,,
+10AY,A1C4S,Q16531;Q96SW2;Q9Y450,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found,"A,B,D,E",Q9Y450;Q96SW2,Q16531,,
+10BT,A1C4R,,NO_UNIPROT_MAPPING,NO_OLDER_EXACT_ID,Unresolved,Requires further protein/ligand validation,,,,Antibody heavy chain: no pre-2024 matches at >=90% identity; light chain: 5 pre-2024 matches at >=90% identity; overall complex history unresolved,
+10BX,A1C41,A0A3Q2IAQ2,NO_OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 4,No older protein or exact ligand ID found,,,,,
+10DW,A1C5C,Q16531;Q92830;Q96SW2,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found,"A,C",Q92830;Q96SW2,Q16531,,

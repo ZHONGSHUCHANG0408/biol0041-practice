@@ -1,0 +1,20 @@
+[
+  {
+    "Chain": "10BT_heavy",
+    "Sequence Length": 234,
+    "Identity Threshold": 0.9,
+    "Total Matches": 1,
+    "Older Matches": 0,
+    "Older Examples": "",
+    "Complete Search": true
+  },
+  {
+    "Chain": "10BT_light",
+    "Sequence Length": 215,
+    "Identity Threshold": 0.9,
+    "Total Matches": 9,
+    "Older Matches": 5,
+    "Older Examples": "8DAO_4;8C1C_2;8DBZ_7;6FIB_2;2XTJ_3",
+    "Complete Search": true
+  }
+]

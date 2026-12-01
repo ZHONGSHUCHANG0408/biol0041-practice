@@ -1,0 +1,11 @@
+PDB ID,Ligand ID,UniProt IDs,Protein History,Ligand History,Provisional Category,Notes
+10AD,A1E02,Q12791,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found
+10AH,A1C4P,A7YT55,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found
+10AI,A1C4P,A7YT55,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found
+10AJ,A1C4J,Q14191,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found
+10AK,A1C4L,Q14191,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found
+10AP,A1C4O,Q14191,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found
+10AY,A1C4S,Q16531;Q96SW2;Q9Y450,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found
+10BT,A1C4R,,NO_UNIPROT_MAPPING,NO_OLDER_EXACT_ID,Unresolved,Requires further protein/ligand validation
+10BX,A1C41,A0A3Q2IAQ2,NO_OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 4,No older protein or exact ligand ID found
+10DW,A1C5C,Q16531;Q92830;Q96SW2,OLD_PROTEIN_FOUND,NO_OLDER_EXACT_ID,Provisional Category 2,Old protein; no older exact ligand ID found
